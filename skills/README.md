@@ -50,6 +50,12 @@ C:\Users\你的用户名\.codex\skills\
 
 [`lab-data-helper/examples/example_data.csv`](./lab-data-helper/examples/example_data.csv) 是一份可以直接试验的示例数据。
 
+一组更完整的可复现测试位于 [`examples/demo/`](./lab-data-helper/examples/demo/)：
+
+- 合成原始数据故意包含缺失值、重复行和多余空格；
+- `evidence/` 保存程序实际生成的检查、清理、统计、OD600 稀释和 CFU 输出；
+- [`课程笔记/04-实验数据技能测试记录.md`](../课程笔记/04-实验数据技能测试记录.md) 解释了每一步结果。
+
 在仓库根目录运行：
 
 ```text

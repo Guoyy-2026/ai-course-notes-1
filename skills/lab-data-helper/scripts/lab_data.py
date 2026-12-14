@@ -146,7 +146,12 @@ def inspect_table(path: Path) -> int:
     print("\n前 5 行预览：")
     print(" | ".join(columns))
     for row in rows[:5]:
-        print(" | ".join(row.get(column, "") for column in columns))
+        print(
+            " | ".join(
+                row.get(column, "") or "（空）"
+                for column in columns
+            )
+        )
     return 0
 
 
